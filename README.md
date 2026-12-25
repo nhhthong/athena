@@ -122,7 +122,7 @@ plugin.json            Plugin manifest for Antigravity and Cursor
 skills/
   think/
     SKILL.md
-    scans/             Market, pain, and law scans
+    references/        Market, pain, and law scan guides
   attack/
     SKILL.md
     references/        Angle guides (rivals, need, environment, motive, history, design) and method notes

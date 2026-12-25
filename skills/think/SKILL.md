@@ -10,7 +10,7 @@ Find product ideas that real evidence supports. An idea makes the list only when
 
 Files used below:
 
-- Scan guides: `scans/` next to this file.
+- Scan guides: `references/scan-*.md` next to this file.
 - Method references: `../attack/references/in-your-own-words.md`, `../attack/references/reframe.md`, and `../attack/references/principle-explain-the-number.md`.
 - Writing rules: `../defense/references/technical-writing.md` and `../defense/references/unslop.md`.
 
@@ -33,9 +33,9 @@ Start the three scans at once, each in its own subagent. Use the Agent tool in C
 
 | Scan | Guide | Covers |
 | --- | --- | --- |
-| Market | `scans/market.md` | Launch boards, verified revenue, search and app charts. For a hackathon: the judging criteria, technical requirements, and submission rules. |
-| Pain | `scans/pain.md` | Complaints and workarounds across forums, Reddit, reviews, issue trackers, and job posts. |
-| Law | `scans/law.md` | The rules that apply in the target country to the kinds of product the other scans point to. For a hackathon entry that the user will not sell or publish, run only the short check in the guide. |
+| Market | `references/scan-market.md` | Launch boards, verified revenue, search and app charts. For a hackathon: the judging criteria, technical requirements, and submission rules. |
+| Pain | `references/scan-pain.md` | Complaints and workarounds across forums, Reddit, reviews, issue trackers, and job posts. |
+| Law | `references/scan-law.md` | The rules that apply in the target country to the kinds of product the other scans point to. For a hackathon entry that the user will not sell or publish, run only the short check in the guide. |
 
 Each brief holds the frame from step 1, the path of its guide, and these instructions:
 
