@@ -25,7 +25,9 @@ Prove the strictest limits by running code.
 1. Build the smallest program that runs the real heavy step: loading the model, building the index, or handling the largest realistic input.
 2. Run it inside the limit with what the machine offers, such as `docker run --memory=2g --cpus=2 --network=none`, `ulimit`, `taskset`, `tc` or a blocking proxy for a slow or missing network, or the platform's own emulator.
 3. Record peak memory, elapsed time, and what failed. Run it at least five times and report the median and the range.
-4. Check each number with `numbers.md`. Above all, confirm that the work happened inside the limit and did not come from a warm cache or a skipped step.
+4. Check each number per `../references/benchmark-checklist.md`. Above all, confirm that the work happened inside the limit and did not come from a warm cache or a skipped step.
+
+Stop when each of the strictest limits has a pass or fail from a run, or a reason it cannot be run here.
 
 If you cannot run the probe, work it out from published figures, such as model size against memory or tokens per second against the time limit. Mark that result as unproven.
 

@@ -14,6 +14,8 @@ Answer each one with sources.
 4. **Who pays, and how much?** The person who owns the budget, the prices of existing tools, and the cost of today's workaround. Use the rivals report if it exists.
 5. **Why is it still unsolved?** The hard part: a technical limit, missing data, incentives that point the wrong way, or a market too small for a company. The best angle for an entry is usually here.
 
+Stop when each question has a sourced answer or a plain "the record does not say".
+
 ## Proof
 
 Open every link and give it a date. Quote the paying party when it states its own reason. Most motives are inferred, so say for each one whether a source states it or you inferred it. Leave out what you cannot confirm, and say what the record does not answer.

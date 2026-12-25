@@ -2,6 +2,10 @@
 
 Find the rules in the target country that apply to the kinds of product the other scans point to. This is research to spot risks early. It is not legal advice, and the report says so.
 
+## Short check
+
+For a hackathon entry that the user will not sell or publish, check only three things: whether the product handles personal data of real people, the licenses of the data, models, and APIs it uses, and the event's own IP and license terms. Then stop.
+
 ## Sources
 
 Use official sources first: the government's legal database or official gazette, the regulator's own site, and the published text of the law or decree. Use a law firm's or a news site's summary only to find the official text, then cite the official text. Record each source's issue date and whether it is in force, because rules change and new ones often have a later start date.

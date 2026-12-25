@@ -106,8 +106,8 @@ In Codex, use `$think`, `$attack`, and `$defense` in place of the slash commands
 ## How the commands fit together
 
 1. `think` scans the market, collects complaints, and checks the law, then ranks ideas by evidence and saves the best three.
-2. `attack` restates the artifact, lists its premises, and writes a test for each one.
-3. It sends one subagent per angle at the same time: premises, rivals, need, environment, motive, history, design, and numbers.
+2. `attack` restates the artifact, picks a quick or full depth, lists its premises, and assigns a test for each one to an angle.
+3. It sends one subagent per angle at the same time: premises, rivals, need, environment, motive, history, design, and numbers. When `think` already gathered evidence, the angles start from it and look for what would disprove it.
 4. It opens every source again, runs every command again, and argues once against each finding from the artifact's side.
 5. It grades each finding as kill, fix, or note, and gives a verdict.
 6. `defense` reads the report and writes the document. A kill finding becomes a cut or a non-goal. A fix finding becomes a requirement, a design change, or an acceptance test. A note becomes a risk or an open question. The document is not done while a finding lacks an answer.
@@ -122,14 +122,14 @@ plugin.json            Plugin manifest for Antigravity and Cursor
 skills/
   think/
     SKILL.md
-    scans/             Guides for the market, pain, and law scans
+    scans/             Market, pain, and law scans
   attack/
     SKILL.md
-    angles/            Guides for each angle of attack
+    angles/            Rivals, need, environment, motive, history, design
+    references/        Method notes: restating, reframing, premises, numbers, proof
   defense/
     SKILL.md
-    references/
-      writing.md       Writing rules for reports and documents
+    references/        Writing rules, how-to-explain notes, cold-reader test
 assets/
   athena-header.png
 ```

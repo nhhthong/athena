@@ -10,7 +10,7 @@ Find out what people launch, what they pay for, and what they search for in the 
 ## Verified revenue
 
 - **TrustMRR** (trustmrr.com) lists startups whose revenue it reads straight from their payment provider, such as Stripe, Paddle, Lemon Squeezy, RevenueCat, or the App Store. A profile shows total revenue, revenue for the last 30 days, monthly recurring revenue, customers, and active subscriptions. Some startups are listed for sale with an asking price. Browse by category and tech stack to find what earns money in the area.
-- TrustMRR's own FAQ says its figures can differ from the provider's dashboard by up to 30%. Report its numbers as approximate, and check each one with `../../attack/angles/numbers.md`.
+- TrustMRR's own FAQ says its figures can differ from the provider's dashboard by up to 30%. Report its numbers as approximate, and check each one per `../../attack/references/principle-explain-the-number.md`.
 - Treat a revenue figure that the founder posted without verification, such as a tweet or a blog post, as a claim.
 
 ## Search and app charts
