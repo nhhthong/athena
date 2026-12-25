@@ -10,8 +10,8 @@ Treat the artifact as wrong and set out to show where. A finding counts only whe
 
 Files used below:
 
-- Angle guides: `angles/` next to this file.
-- Method references: `references/` next to this file.
+- Angle guides: `references/angle-*.md` next to this file.
+- Method references: the other files in `references/`.
 - Writing rules: `../defense/references/technical-writing.md` and `../defense/references/unslop.md`.
 
 ## 1. Restate
@@ -42,12 +42,12 @@ Run every angle that the artifact gives something to aim at. Leaving one out nee
 | Angle | Run it when the artifact | Guide |
 | --- | --- | --- |
 | Premises | Has premises that no other angle covers | Step 3 |
-| Rivals | Claims something is new, names competitors, or is a hackathon entry | `angles/rivals.md` |
-| Need | Assumes that people want it | `angles/need.md` |
-| Environment | Names a device, runtime, offline use, a memory or time limit, or a host platform | `angles/environment.md` |
-| Motive | Answers a sponsor brief, a prize, or an employer's request | `angles/motive.md` |
-| History | Changes an existing system | `angles/history.md` |
-| Design | Describes a design that someone will build | `angles/design.md` |
+| Rivals | Claims something is new, names competitors, or is a hackathon entry | `references/angle-rivals.md` |
+| Need | Assumes that people want it | `references/angle-need.md` |
+| Environment | Names a device, runtime, offline use, a memory or time limit, or a host platform | `references/angle-environment.md` |
+| Motive | Answers a sponsor brief, a prize, or an employer's request | `references/angle-motive.md` |
+| History | Changes an existing system | `references/angle-history.md` |
+| Design | Describes a design that someone will build | `references/angle-design.md` |
 | Numbers | States any figure: market size, votes, latency, cost | `references/principle-explain-the-number.md`, and `references/benchmark-checklist.md` for performance |
 
 Every angle stops when three more searches or probes add nothing new, or when its premises are settled, whichever comes first. It reports where it stopped.

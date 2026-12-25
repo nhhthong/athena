@@ -26,7 +26,7 @@ For each piece, record the link, the date, the exact words, and any number the s
 - **Recency**: whether the evidence comes from the last 12 months. A need that peaked years ago may already be met.
 - **Disproof**: search for the evidence you wrote in step 2 as hard as you searched for the need. Report what you found.
 
-Check every count per `../references/principle-explain-the-number.md`. Ask what else could produce it, such as bots, one loud user, or the vendor's own staff.
+Check every count per `principle-explain-the-number.md`. Ask what else could produce it, such as bots, one loud user, or the vendor's own staff.
 
 Stop when three more searches turn up no new person with the problem, or when the disproof search and the need search have each covered every place in the list above.
 

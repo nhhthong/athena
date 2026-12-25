@@ -125,8 +125,7 @@ skills/
     scans/             Market, pain, and law scans
   attack/
     SKILL.md
-    angles/            Rivals, need, environment, motive, history, design
-    references/        Method notes: restating, reframing, premises, numbers, proof
+    references/        Angle guides (rivals, need, environment, motive, history, design) and method notes
   defense/
     SKILL.md
     references/        Writing rules, how-to-explain notes, cold-reader test
