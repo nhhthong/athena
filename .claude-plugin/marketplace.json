@@ -1,6 +1,6 @@
 {
   "name": "athena",
-  "description": "Spec attack and technical documentation skills.",
+  "description": "Product idea research, spec attack, and technical documentation skills.",
   "owner": {
     "name": "nhhthong"
   },
@@ -8,7 +8,7 @@
     {
       "name": "athena",
       "source": "./",
-      "description": "Attack a spec, plan, or idea until only proven findings remain, then write the technical documents that survive the attack."
+      "description": "Find product ideas that evidence supports, attack a spec or idea until only proven findings remain, then write the technical documents that survive the attack."
     }
   ]
 }

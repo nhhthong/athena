@@ -2,18 +2,19 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "athena",
   "version": "0.1.0",
-  "description": "attack a spec, plan, or idea until only proven findings remain, then write the technical documents that survive the attack.",
+  "description": "find product ideas that evidence supports, attack a spec or idea until only proven findings remain, then write the technical documents that survive the attack.",
   "author": {
     "name": "Thong"
   },
   "license": "MIT",
   "keywords": [
     "athena",
+    "think",
     "attack",
     "defense",
+    "product-ideas",
     "spec-review",
     "technical-writing",
-    "hackathon",
-    "validation"
+    "hackathon"
   ]
 }
