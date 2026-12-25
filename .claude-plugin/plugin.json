@@ -1,0 +1,9 @@
+{
+  "name": "athena",
+  "version": "0.1.0",
+  "description": "Attack a spec, plan, or idea until only proven findings remain, then write the technical documents that survive the attack.",
+  "author": {
+    "name": "Thong"
+  },
+  "license": "MIT"
+}

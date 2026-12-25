@@ -1,0 +1,14 @@
+{
+  "name": "athena",
+  "description": "Spec attack and technical documentation skills.",
+  "owner": {
+    "name": "nhhthong"
+  },
+  "plugins": [
+    {
+      "name": "athena",
+      "source": "./",
+      "description": "Attack a spec, plan, or idea until only proven findings remain, then write the technical documents that survive the attack."
+    }
+  ]
+}
