@@ -14,8 +14,6 @@ Search each place with the words users type when something goes wrong, not with 
 - **Job posts**: posts that hire someone to do a task by hand. A company paying a salary for the task shows that the problem costs money.
 - **Workarounds**: scripts, spreadsheets, browser extensions, and forks that people built to get around a missing feature.
 
-Several of these sites block automated access. Follow `../../attack/references/source-access.md` when one does.
-
 ## What to record
 
 For each complaint: the link, the date of the post, the date you opened it, the exact words, and the number the page shows, such as votes, reactions, or views. Count separate people. Ten posts from one person are one data point.
@@ -28,4 +26,4 @@ Group complaints that describe the same problem. For each group, write one sente
 
 ## Return
 
-The groups, sorted by the number of separate people. For each group: the sentence, two or three exact quotes with links, the count, the count in the target country, the newest date, and the workarounds people use today. Then the blocked sources, apart from the searches that found nothing.
+The groups, sorted by the number of separate people. For each group: the sentence, two or three exact quotes with links, the count, the count in the target country, the newest date, and the workarounds people use today.

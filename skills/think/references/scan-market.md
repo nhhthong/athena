@@ -10,12 +10,12 @@ Find out what people launch, what they pay for, and what they search for in the 
 ## Verified revenue
 
 - **TrustMRR** (trustmrr.com) lists startups whose revenue it reads straight from their payment provider, such as Stripe, Paddle, Lemon Squeezy, RevenueCat, or the App Store. A profile shows total revenue, revenue for the last 30 days, monthly recurring revenue, customers, and active subscriptions. Some startups are listed for sale with an asking price. Browse by category and tech stack to find what earns money in the area.
-- TrustMRR's own FAQ says its figures can differ from the provider's dashboard by up to 30%. Report its numbers as approximate, and check each one per `../../attack/references/principle-explain-the-number.md`.
+- TrustMRR's own FAQ says its figures can differ from the provider's dashboard by up to 30%. Report its numbers as approximate.
 - Treat a revenue figure that the founder posted without verification, such as a tweet or a blog post, as a claim.
 
 ## Search and app charts
 
-- **Google Trends** (trends.google.com) shows relative interest in a search term over time and by region, based on a sample of Google and YouTube searches. Use it to compare terms and to see whether interest is rising or falling. It does not give search counts. It often refuses automated requests. Follow `../../attack/references/source-access.md` when a site here is blocked.
+- **Google Trends** (trends.google.com) shows relative interest in a search term over time and by region, based on a sample of Google and YouTube searches. Use it to compare terms and to see whether interest is rising or falling. It does not give search counts.
 - **Google Play** and **App Store** top charts show which apps lead in a category and country. Record the rank, the category, the country, and the date, because charts change daily.
 
 ## Hackathon rules
@@ -31,4 +31,4 @@ When the target is a hackathon, read the event's own pages: the overview, the of
 
 ## Return
 
-A list of what launched, earned, or trended in the area, each item with its link, the country it covers, the date you opened it, and the number the source shows. The hackathon rules as a checklist, when they apply. The three to five problem areas that the evidence points to most strongly. The blocked sources, apart from the searches that found nothing.
+A list of what launched, earned, or trended in the area, each item with its link, the country it covers, the date you opened it, and the number the source shows. The hackathon rules as a checklist, when they apply. The three to five problem areas that the evidence points to most strongly.

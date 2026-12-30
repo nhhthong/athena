@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "athena",
   "version": "0.1.0",
-  "description": "find product ideas that evidence supports, attack a spec or idea until only proven findings remain, then write the technical documents that survive the attack.",
+  "description": "Find product ideas that evidence supports, attack a spec or idea until only proven findings remain, write the technical documents that survive the attack, and solve optimization and other hard problems.",
   "author": {
     "name": "Thong"
   },
@@ -12,6 +12,8 @@
     "think",
     "attack",
     "defense",
+    "optimize",
+    "crack",
     "product-ideas",
     "spec-review",
     "technical-writing",

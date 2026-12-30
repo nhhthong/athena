@@ -14,9 +14,9 @@
 
 ## Overview
 
-athena is a set of three agent skills for Claude Code, Codex, Antigravity, and Cursor. It finds product ideas, tests a plan, idea, spec, or hackathon entry from the side of the people who will use it, pay for it, or judge it, and writes the documents, all before anyone writes the code.
+athena is a set of five agent skills for Claude Code, Codex, Antigravity, and Cursor. It finds product ideas, tests a plan, idea, spec, or hackathon entry from the side of the people who will use it, pay for it, or judge it, and writes the documents, all before anyone writes the code. Two more skills solve hard problems: `optimize` improves a number, and `crack` finds a way into a problem that has none.
 
-All three skills follow one rule. A finding counts only when a page opened in the session or a command run in the session backs it. Everything else is dropped or marked as unproven.
+All five skills follow one rule. A finding counts only when a page opened in the session or a command run in the session backs it. Everything else is dropped or marked as unproven.
 
 Each page also passes a source filter. Copied articles, affiliate lists, and figures without a source are rejected, and a page counts only for the kind of claim it can prove. When a site blocks access, the skill tells you before it starts, and says whether an API key, an export, or a pasted page would open it. Keys stay in environment variables, never in the chat.
 
@@ -24,7 +24,7 @@ Each page also passes a source filter. Copied articles, affiliate lists, and fig
 
 ## Which command to start with
 
-Each skill first settles two things: what you are making, and what you already have.
+`think`, `attack`, and `defense` first settle two things: what you are making, and what you already have.
 
 | You have | Hackathon | SaaS, mobile app, or plugin |
 | --- | --- | --- |
@@ -32,7 +32,15 @@ Each skill first settles two things: what you are making, and what you already h
 | A brief you must follow, such as event rules or a client request | `think`, with the brief as constraints | `think`, with the brief as constraints |
 | An idea or a spec | `attack`: checks the entry against the rules and the judging criteria | `attack`: checks the law, store policy, channel, retention, and unit cost |
 
-Internal tools work too. They skip the payment and viability checks.
+Internal tools and client work are supported too. Internal tools skip the payment and viability checks.
+
+For a problem to solve:
+
+| Your problem | Command |
+| --- | --- |
+| It works, but a number has to improve: speed, cost, memory, a score, or a schedule | `optimize` |
+| Nobody knows how to solve it, or every try has failed | `crack` |
+| It worked before and now it is broken | Neither. Use a debugging tool. |
 
 ## Commands
 
@@ -41,6 +49,8 @@ Internal tools work too. They skip the payment and viability checks.
 | `think` | Finds product ideas. It sends parallel subagents to scan launch boards such as Product Hunt, verified revenue on TrustMRR, Google Trends and app charts, and real complaints across the internet. For a product it checks the law in the country where you plan to publish, and for a hackathon it reads the judging criteria, technical requirements, and submission rules. It ranks ideas by evidence and hands the best to `attack`. |
 | `attack` | Treats the artifact as wrong until proven otherwise. It lists every premise the artifact depends on, then tests each one against the law or the event rules, viability, rivals, real user need, the runtime environment, the sponsor's motive, the design, and the numbers. It checks and argues against each finding, then returns **ship**, **fix**, **unproven**, or **kill**, and saves a report. It returns **ship** only when evidence supports every top premise. |
 | `defense` | By default writes the full document set of a professional software project into `docs/`: PRD (or GDD for a game), SRS, architecture, ADRs, design, data model, API, interface, threat model, test plan and cases, deployment, runbook, user guide, project plan, traceability matrix, and changelog. Missing facts stay visible as `TBD`. A design choice that nobody has made yet is filled in and marked **Proposed**. A hackathon entry and a free developer library get a short set. Name a document to get only that one, including an RFC, ADR, README, runbook, API reference, tutorial, or hackathon submission. It traces every claim to a source or a run, runs every safe command from a clean start and marks the rest as not run, answers each `attack` finding by id, and tests the result on a reader who knows nothing else. |
+| `optimize` | Improves one number under constraints. It measures a baseline, works out the best result that is possible, changes one thing at a time, and keeps a change only when the gain is larger than the noise. |
+| `crack` | Works on a problem with no known way in. It builds a checker and small cases, looks for a known twin, tries two or three different routes, and attacks its own answer. It returns a checked solution, a proof that the problem cannot be solved, or the exact point that is still open. |
 
 ## Installation
 
@@ -51,7 +61,7 @@ Internal tools work too. They skip the payment and viability checks.
 /plugin install athena@athena
 ```
 
-Claude Code adds the plugin name to each skill, so the commands are `/athena:think`, `/athena:attack`, and `/athena:defense`. The skills start only when you type the command.
+Claude Code adds the plugin name to each skill, so the commands are `/athena:think`, `/athena:attack`, `/athena:defense`, `/athena:optimize`, and `/athena:crack`. The skills start only when you type the command.
 
 ### Codex
 
@@ -63,7 +73,7 @@ mkdir -p ~/.agents/skills
 cp -r athena/skills/* ~/.agents/skills/
 ```
 
-Run a skill with `$think`, `$attack`, or `$defense`, or pick it from `/skills`. Codex turns off network access for commands by default, and its web search may read a cached index. Turn on network access and live search before you run `think` or `attack`.
+Run a skill with its name, such as `$think` or `$crack`, or pick it from `/skills`. Codex turns off network access for commands by default, and its web search may read a cached index. Turn on network access and live search before you run `think` or `attack`.
 
 ### Antigravity
 
@@ -119,7 +129,14 @@ Write the version that survives the attack:
 /athena:defense write the RFC for docs/spec.md and answer every finding in docs/attack-spec.md
 ```
 
-In Codex, use `$think`, `$attack`, and `$defense` in place of the slash commands.
+Solve a hard problem:
+
+```
+/athena:optimize make scripts/report.py finish in under 10 seconds with the same output
+/athena:crack pick the most valuable bookings when at most 3 can overlap; two greedy tries gave wrong answers
+```
+
+In Codex, use `$` and the skill name in place of the slash commands.
 
 ## How the commands fit together
 
@@ -144,10 +161,15 @@ skills/
     references/        Market, pain, and law scan guides
   attack/
     SKILL.md
-    references/        Frame, hackathon and product modes, research and source rules, angle guides, and method notes
+    references/        Frame, modes, evidence and access rules shared by the skills, and angle guides
   defense/
     SKILL.md
-    references/        Document sets by project type, writing rules, how-to-explain notes, cold-reader test
+    references/        Document sets, required sections, and writing rules
+  optimize/
+    SKILL.md
+    references/        Benchmark checklist
+  crack/
+    SKILL.md
 assets/
   athena-header.png
 ```
