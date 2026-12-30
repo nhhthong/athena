@@ -15,7 +15,7 @@ Find out what people launch, what they pay for, and what they search for in the 
 
 ## Search and app charts
 
-- **Google Trends** (trends.google.com) shows relative interest in a search term over time and by region, based on a sample of Google and YouTube searches. Use it to compare terms and to see whether interest is rising or falling. It does not give search counts.
+- **Google Trends** (trends.google.com) shows relative interest in a search term over time and by region, based on a sample of Google and YouTube searches. Use it to compare terms and to see whether interest is rising or falling. It does not give search counts. It often refuses automated requests. Follow `../../attack/references/source-access.md` when a site here is blocked.
 - **Google Play** and **App Store** top charts show which apps lead in a category and country. Record the rank, the category, the country, and the date, because charts change daily.
 
 ## Hackathon rules
@@ -25,9 +25,10 @@ When the target is a hackathon, read the event's own pages: the overview, the of
 - The judging criteria and their weights, if the rules give them.
 - Required technology: a sponsor API, platform, model, or SDK that every entry must use.
 - What to submit: the repository and whether it must be public, a demo video and its length limit, a written description, a deployed link, and any license or IP terms.
-- Who may enter, the team size limit, and the deadline with its time zone.
+- Who may enter, the team size limit, the number of entries per team, and the deadline with its time zone.
+- When work may start, whether existing code or an existing project is allowed, and what has to be disclosed, such as third-party code or AI tools.
 - The winners and finalists from earlier rounds of the same event, and what they built.
 
 ## Return
 
-A list of what launched, earned, or trended in the area, each item with its link, the date you opened it, and the number the source shows. The hackathon rules as a checklist, when they apply. The three to five problem areas that the evidence points to most strongly.
+A list of what launched, earned, or trended in the area, each item with its link, the country it covers, the date you opened it, and the number the source shows. The hackathon rules as a checklist, when they apply. The three to five problem areas that the evidence points to most strongly. The blocked sources, apart from the searches that found nothing.
