@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Think
 
-Find product ideas that real evidence supports. An idea makes the list only when it passes every gate of its mode, with a source for each. A gate that only evidence from another country supports is marked as not proven here. Hand the best ideas to the **attack** skill. Do not build anything.
+Find product ideas that real evidence supports. An idea makes the list only when it passes every gate of its mode, with a source for each. A gate that rests only on evidence from another country or another kind of user is marked as not proven here. Hand the best ideas to the **attack** skill. Do not build anything.
 
 If the user did not ask for this skill by name, say what it would do and how many searches it may use, and wait for a yes.
 
@@ -55,12 +55,12 @@ When the tool has no subagents, run the scans yourself in this order: Market, Pa
 1. Group the pain points that describe the same problem. Count separate people, not posts.
 2. For each group, write one idea: who has the problem, what the product does about it, and the smallest version that proves it works.
 3. Attach the evidence. Check every count and revenue figure per `../attack/references/principle-explain-the-number.md`.
-4. Apply the gates under "what stays on the list" in the mode file. For an internal tool, the gate is an account of the problem from the team itself. An idea that breaks a constraint from the brief is dropped in every mode. When a gate cannot be judged only because its sources were blocked, list the idea under Unknowns, not under Dropped.
+4. Apply the gates under "what stays on the list" in the mode file. For an internal tool, the gate is an account of the problem from the team itself. An idea that breaks a constraint from the brief is dropped in every mode. When a gate is not met and a source that matters for it was blocked, list the idea under Unknowns, not under Dropped.
 5. For a hackathon, map each idea that is left to the judging criteria and the required technology.
 
 ## 4. Rank
 
-Score each idea that passed the gates from 1 to 5 on each line, and give the reason and the source for each score. A 1 means the evidence points against the idea, a 3 means it is mixed or thin, and a 5 means several independent sources support it. When the sources for a line were blocked, write "unknown" and give no score. Then show the total as a range: count each unknown line as 1 at the low end and as 5 at the high end. Sort by the low end, so that missing evidence never beats real evidence.
+Score each idea that passed the gates from 1 to 5 on each line, and give the reason and the source for each score. A 1 means the evidence points against the idea, a 3 means it is mixed or thin, and a 5 means several independent sources support it. Use 2 and 4 for what falls between. When the sources for a line were blocked, or the user did not give the limits it depends on, write "unknown" and give no score. Then show the total as a range: count each unknown line as 1 at the low end and as 5 at the high end. Sort by the low end, so that missing evidence never beats real evidence.
 
 - **Pain**: how many people, how often, and how much it costs them.
 - **Payment**: proof that people pay for this or something near it.

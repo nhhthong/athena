@@ -42,7 +42,7 @@ Use the sections in the table. When the repository already has a template for th
 | PRD | `docs/PRD.md` | Explanation | Problem and its evidence, users and buyer, goals (`G-1`) with the number that shows success, non-goals, main user flows, scope of the first version, price and channel, legal and store constraints, risks, open questions |
 | Game design document | `docs/GDD.md` | Reference | One-sentence pitch, target player and platform, evidence that players want it, goals (`G-1`) with the number that shows success, non-goals, design pillars, core loop, mechanics each with its rules and numbers, controls, progression and difficulty, content list for the first version, art and sound direction, monetization if any, channel, legal and store constraints such as age rating and paid random items, comparable games and how this one differs, what a playtest must show, risks, open questions |
 | Architecture | `docs/ARCHITECTURE.md` | Explanation | Stakeholders and their concerns, C4 context, container, and component views each naming the concern it answers, external systems, main parts and what each owns, how data moves, main decisions with links to their ADRs, limits with their numbers, security and failure handling, risks |
-| Spec (SRS) | `docs/SRS.md` | Reference | Purpose and scope, definitions, users and their environment, constraints and assumptions, external interfaces, numbered functional requirements each with a pass criterion in one sentence, quality requirements each with a number to meet, data and legal requirements, non-goals, open questions |
+| Spec (SRS) | `docs/SRS.md` | Reference | Purpose and scope, definitions, users and their environment, constraints and assumptions, external interfaces, numbered functional requirements each with its goal and a pass criterion in one sentence, quality requirements each with its goal and a number to meet, data and legal requirements, non-goals, open questions |
 | RFC or design doc | `docs/rfc/<number>-<title>.md` | Explanation | Context, problem, proposal, alternatives and why each lost, risks, rollout, open questions |
 | ADR | `docs/adr/<number>-<title>.md` | Explanation | Title, status, context, decision, consequences |
 | README | `README.md` | How-to guide | What it is in one sentence, install, quick start with its expected output, usage, limits, and a link to the reference for configuration |
@@ -74,7 +74,7 @@ A document cannot repair something already built. If a finding needs a change in
 - **Fix**: a requirement, a design change, or an acceptance test that resolves it.
 - **Note**: a line under risks or open questions.
 
-The work is not done while any finding lacks an answer. A PRD, GDD, spec, or RFC ends with a table that maps each finding id to the section that answers it. In a set with `docs/RTM.md`, its second table holds that map and names the file as well as the section.
+The work is not done while any finding lacks an answer. When you write a single PRD, GDD, spec, or RFC that stays internal, end it with a table that maps each finding id to the section that answers it. If it will be published, put that table in the answers file. In a set with `docs/RTM.md`, its second table holds that map and names the file as well as the section.
 
 ## 5. Write and test
 

@@ -38,7 +38,7 @@ When a later file changes an earlier one, such as a control from the threat mode
 | Kind | Change to the standard set |
 | --- | --- |
 | Game | `docs/GDD.md` replaces `docs/PRD.md`. Add `docs/ASSET-LIST.md`. Add `docs/ECONOMY.md` if it has a currency or purchases that a player can repeat. A one-time unlock stays in the GDD. |
-| Mobile app, or a game in an app store | Add `docs/STORE-SUBMISSION.md` and `docs/PRIVACY.md`. |
+| Mobile app, a game in an app store, or a plugin sold in a marketplace | Add `docs/STORE-SUBMISSION.md` and `docs/PRIVACY.md`. |
 | Handles personal data | Add `docs/PRIVACY.md`. |
 | Has an AI model at its core | Add `docs/EVALUATION.md`. |
 | Free library, CLI, or developer plugin that handles no customer data | Write only `README.md`, `docs/SRS.md`, `docs/ARCHITECTURE.md`, `docs/adr/`, `docs/API.md`, `docs/TEST-PLAN.md`, and `docs/INDEX.md`. |
@@ -50,8 +50,8 @@ Skip a file only when its subject does not exist in the project, such as `API.md
 
 ## Rules for every file
 
-- **Control block.** Leave it out of `README.md`, `CHANGELOG.md`, `SUBMISSION.md`, and schema files, and track those in `INDEX.md` or in your reply. Start every other file with a table: document title, project, version, status, date, owner, approver, and change history. A new file is version 0.1 with the status **Draft**. Only the user can mark one **Approved**.
-- **Propose design choices.** A design choice is something the team decides, such as a grid size, a lose rule, a frame rate target, or a response time. Do not leave it as `TBD`. Pick a sensible value, mark it **Proposed**, and give the reason in one line, such as a comparable product or a platform guideline. Only the user can confirm it. A game design document with empty mechanics is not finished.
+- **Control block.** Leave it out of `README.md`, `CHANGELOG.md`, `SUBMISSION.md`, and schema files, and track those in `INDEX.md` or in your reply. Start every other file with a table: document title, project, version, status, date, and change history. Name the owner and the approver of every file once, in `INDEX.md`. A new file is version 0.1 with the status **Draft**. Only the user can mark one **Approved**.
+- **Propose design choices.** A design choice is something the team decides, such as a grid size, a lose rule, a frame rate target, or a response time. Do not leave it as `TBD`. Pick a sensible value, mark it **Proposed**, and give the reason in one line, such as a comparable product or a platform guideline. Only the user can confirm it. When a whole table or section is proposed, mark its heading once instead of every value. A game design document with empty mechanics is not finished.
 - **Do not invent facts.** A fact is something that is true or not, such as a user count, a law, a name, a date, or a measured result. When one is missing, write `TBD`, what is needed, and who can supply it. A professional document with a visible gap is correct. One with an invented figure, name, or date is not.
 - **Planned or real.** Before the code exists, the README, deployment guide, runbook, user guide, and API describe a plan. Say so in the control block, or in the first line of a file without one, and mark their commands "not run".
 - **Ids.** Number goals `G-1`, functional requirements `FR-1`, quality requirements `NFR-1`, threats `T-1`, risks `R-1`, and test cases `TC-1`. Never reuse an id.
@@ -72,7 +72,7 @@ Sections for the PRD, GDD, SRS, architecture, ADR, README, runbook, API referenc
 - **`USER-GUIDE.md`**: who it is for, getting started, one section per task, problems and their fixes, and where to get help.
 - **`PROJECT-PLAN.md`**: scope, milestones with exit criteria, roles, dependencies, the risk register with an owner and a response for each risk, and the definition of done. Take dates only from the user.
 - **`RTM.md`**: two tables. The first has one row per requirement: its goal, the source of the need, the design section, the test cases, and the status. The second has one row per attack finding: its id, its grade, the answer, and the file and section that hold it, including findings answered by a risk, a non-goal, or a change to the build. List each requirement that lacks a test and each test that lacks a requirement.
-- **`INDEX.md`**: every file in the set with its reader, version, status, and its counts of open `TBD` and **Proposed** items, plus the files that are not applicable and why.
+- **`INDEX.md`**: every file in the set with its reader, owner, approver, version, status, and its counts of open `TBD` and **Proposed** items, plus the files that are not applicable and why.
 - **`ASSET-LIST.md`**: each art, sound, animation, and text asset with its format, source, license, and status.
 - **`ECONOMY.md`**: each currency, where it comes from and where it is spent, prices, progression speed with the arithmetic, and the rules on paid random items in the target country.
 - **`STORE-SUBMISSION.md`**: everything the store asks for before release. The listing text and images, category, age rating answers, target age group, ads declaration, in-app purchases, privacy policy link, account deletion path, a test account or access steps for the reviewer, and each kind of data the app and its SDKs collect with the answer it leads to on the privacy form. Take the questions from the store's current pages, and mark each one ready or missing.
@@ -86,6 +86,6 @@ Before you report, check these across the files that this set contains, and fix 
 
 1. Every goal has a requirement, every requirement has a test case, and `RTM.md` shows both.
 2. Names, numbers, and ids match between files, and every link between them opens.
-3. Every `TBD` and every **Proposed** value is counted in `INDEX.md`.
+3. `INDEX.md` gives the number of `TBD` and **Proposed** markers in each file, and it matches `grep -ow TBD <file> | wc -l` and `grep -o '\*\*Proposed\*\*' <file> | wc -l`. Use each marker only where something is open. A marked heading counts once.
 4. Every attack finding has its answer in the second table of `RTM.md`, or in the answers file when there is no `RTM.md`.
 5. No document for outsiders shows a finding id, a verdict, or an untested premise.
