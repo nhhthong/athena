@@ -5,6 +5,7 @@ Settle five fields before any other work. Take them from the conversation and th
 - **Mode**
   - **Hackathon**: an entry that judges score. Read `mode-hackathon.md`. Get the event page link or the rules document.
   - **Product**: a SaaS, a mobile app, a game, a plugin, or anything else that people will buy or install. Read `mode-product.md`. Open exploration counts as this mode.
+  - **Client work**: a product built to a client's request. Use the product mode without its Viability angle. The client's request is the brief, and it counts as proof of need for the client.
   - **Internal**: a tool for the user's own team. Neither mode file applies. The need comes from the team's own account, tickets, or logs, so ask for them now. A dated account from a named role in the team counts as proof of need. Nobody has to pay for it, so leave out payment and viability.
 - **Input**
   - **Nothing**: the user has an area or a question.

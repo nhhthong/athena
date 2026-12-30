@@ -76,7 +76,7 @@ Each brief holds the frame, the artifact's path, the path of the user's brief if
 
 1. Combine findings that have one cause. Grade each one by what it does to the person who uses the artifact, pays for it, or judges it, per `references/principle-experience-first.md`. The mode file adds its own conditions.
    - **Kill**: a top premise is false or a blocking rule cannot be met, and neither a change nor a cut within the artifact's scope leaves something worth shipping.
-   - **Fix**: a requirement fails, and a change or a cut within scope repairs it. Name the change or the cut.
+   - **Fix**: a requirement fails, and a change or a cut within scope repairs it. Name the change or the cut. Within scope means that the user, the problem, the requirements of the brief, and the time left stay the same. A change of technology or hosting is within scope if the time left allows it.
    - **Note**: true, but no decision changes because of it.
 2. For each kill and fix finding, open its source again, check that it passes `references/source-filter.md` for that kind of claim, and run its command again, per `references/principle-prove-it-works.md`. One repeat is enough. Drop a finding that does not repeat or whose only source fails the filter. A note keeps its first check.
 3. Argue against each kill and fix finding once, from the artifact's side, with a source or a run of your own. A finding that survives keeps its place. A finding that loses moves to Dropped, along with the argument that beat it.
@@ -113,9 +113,9 @@ Save the report as `attack-<artifact-name>.md` next to the artifact, so **defens
 - **Sources**: the blocked ones, with the premise or finding each one affects and what the user can provide to open it. Then the rejected ones, with the reason.
 - **Next**: the first line that applies, each with its exact command.
   1. **Kill**: attack the next `think` file if there is one, or run **think** again.
-  2. An unmet mandatory rule, whatever the verdict: say what to change in the entry or the product, by when, and then the **attack** command that checks it again.
+  2. An unmet mandatory rule in a hackathon entry or in something already built: say what to change and by when, and then the **attack** command that checks it again. If a top premise is untested as well, print its test next to it.
   3. **Unproven**: the test to run first, and then the **attack** command that takes its result.
-  4. A fix finding in something already built: the change to make, and then the **attack** command.
-  5. **Fix** or **ship** with nothing built yet: the **defense** command with the path of this report.
+  4. Any other fix finding in something already built: the change to make, and then the **attack** command.
+  5. **Fix** or **ship** with nothing built yet: the **defense** command with the path of this report. An unmet rule becomes a requirement there.
 
 Write the report per `../defense/references/technical-writing.md`. Put the verdict first, then the artifact and the frame.

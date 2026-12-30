@@ -6,12 +6,12 @@ A product survives when a named person pays for it or keeps using it, a channel 
 
 Drop an idea that fails any of these, and name the one it failed.
 
-1. At least one real user in the target country complains about the problem. For a game, players of comparable games count: what they praise, what they complain about, and what they ask for.
-2. At least one sign from the target country shows that someone there pays or would pay: a competitor's price, verified revenue in the same niche, or a job post. If the user says the product will be free, use a sign of adoption instead, such as installs of a similar product.
+1. At least one real user in the target country, who fits the user named in the frame, complains about the problem. For a game, players of comparable games count: what they praise, what they complain about, and what they ask for.
+2. At least one sign from the target country shows that someone there pays or would pay: a competitor's price together with ratings, reviews, or sales that show people buy it, verified revenue in the same niche, or a job post. If the user says the product will be free, use a sign of adoption instead, such as installs of a similar product.
 3. The user can get every license or approval it needs in time. Narrow the idea to avoid the license if you can.
 4. The team can build the smallest useful version within the limits.
 
-When the only evidence for 1 or 2 comes from another country, the gate is **not proven here**. Keep the idea, mark it that way in the table and the handoff file, and rank it below every idea that passed in full. Make "people in the target country have this problem" or "pay for it" a premise for **attack**.
+When the only evidence for 1 or 2 comes from another country, or from people whose page does not show that they fit the user in the frame, the gate is **not proven here**. Keep the idea, mark it that way in the table and the handoff file, and rank it below every idea that passed in full. Make "this user in the target country has this problem" or "pay for it" a premise for **attack**.
 
 ## Think: how to rank
 

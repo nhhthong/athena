@@ -4,7 +4,7 @@ Collect complaints from real people about problems in the area the user cares ab
 
 ## Where to look
 
-When the frame names a country, search in its language first, and on the forums, groups, and stores that people there use. Then search in English for comparison. Record the country of each person when the page shows it, and "unknown" when it does not.
+When the frame names a country, search in its language first, and on the forums, groups, and stores that people there use. Then search in English for comparison. Record the country and the occupation or role of each person when the page shows it, and "unknown" when it does not.
 
 Search each place with the words users type when something goes wrong, not with product names. Good queries look like "how do I ... without ...", "... is so slow", "alternative to ...", "I wish ... could", and the exact text of common error messages.
 
