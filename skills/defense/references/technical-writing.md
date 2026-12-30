@@ -1,6 +1,6 @@
 # Technical writing
 
-The reader is an engineer at the end of a long day who will read each sentence once. Every report from **think** and **attack** and every document from **defense** is written for that reader. When the draft is done, run `unslop.md` over it.
+The reader is an engineer at the end of a long day who will read each sentence once. Every report from **think** and **attack** and every document from **defense** is written for that reader. A document from **defense** also goes through `unslop.md`.
 
 ## Core rules
 

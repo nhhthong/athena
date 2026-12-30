@@ -8,7 +8,7 @@ For a hackathon entry that the user will not sell or publish, check only three t
 
 ## Sources
 
-Use official sources first: the government's legal database or official gazette, the regulator's own site, and the published text of the law or decree. Use a law firm's or a news site's summary only to find the official text, then cite the official text. Record each source's issue date and whether it is in force, because rules change and new ones often have a later start date.
+Use official sources first: the government's legal database or official gazette, the regulator's own site, and the published text of the law or decree. Use a law firm's or a news site's summary only to find the official text, then cite the official text. Search for later texts that amend it. Record each source's issue date and whether it is in force today, because rules change and new ones often have a later start date.
 
 When the official text is not in a language you read well, say so, and quote the original next to your translation.
 

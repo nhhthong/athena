@@ -6,7 +6,7 @@ Before you search, write the result that would end or change the idea. For examp
 
 ## Where to look
 
-Cover each one that applies. Past hackathon entries apply only to a hackathon. Search with the field's own name for the problem as well as the plain words the artifact uses for it. Leave out an unreleased product name, per `research-rules.md`.
+Cover each one that applies. Past hackathon entries apply only to a hackathon. Search with the field's own name for the problem as well as the plain words the artifact uses for it.
 
 1. Products: vendor sites, pricing pages, changelogs, and marketplace listings such as the Atlassian Marketplace, the VS Code Marketplace, the Chrome Web Store, and app stores.
 2. Open source: GitHub and GitLab, searched by topic and by the error message or task that people type. Record stars, the last commit date, and the open issue count.
@@ -14,13 +14,9 @@ Cover each one that applies. Past hackathon entries apply only to a hackathon. S
 4. Complaints: the rivals' own issue trackers, one-star and two-star reviews on G2, Capterra, and app stores, Reddit, Hacker News, Stack Overflow, and support forums. Copy the user's exact words.
 5. Market signals: funding and acquisition news, job posts that mention the problem, and analyst or sponsor reports. Use a market size only when its source gives the method and the date.
 
-Stop searching a place when three more queries turn up nothing new. Say where you stopped.
+## Test the claims
 
-## Proof
-
-Open each link and check that it supports what you cite it for. Give every source a date. Label each claim as a fact (a source states it), an inference (you worked it out), or unknown. Leave out what you cannot confirm.
-
-What a vendor says about its own product is a claim. When it is cheap, test the claim: install the product in a sandbox per `research-rules.md`, run the demo, or open the docs page that would show the limit. Mark a rival you could not run as "untested".
+What a vendor says about its own product is a claim. When it is cheap, test the claim: install the product in a sandbox, run the demo, or open the docs page that would show the limit. Mark a rival you could not run as "untested".
 
 ## Compare
 

@@ -17,7 +17,7 @@ Rank each piece by how close it is to what people actually do. Trust the higher 
 3. Answers to questions: surveys and interviews. These count for less, because people report needs that they never act on.
 4. Vendor and sponsor statements. These are claims, not evidence.
 
-For each piece, record the link, the date, the exact words, and any number the source shows. Count people, not posts. Ten posts from one person are one data point.
+Record the exact words and any number the source shows. Count people, not posts. Ten posts from one person are one data point.
 
 ## Test it
 
@@ -26,8 +26,6 @@ For each piece, record the link, the date, the exact words, and any number the s
 - **Workaround**: what people do today and how much it hurts. A cheap workaround limits what a better tool is worth.
 - **Recency**: whether the evidence comes from the last 24 months. Mark older evidence as old. A need that peaked years ago may already be met.
 - **Disproof**: search for the evidence you wrote in step 2 as hard as you searched for the need. Report what you found.
-
-Check every count per `principle-explain-the-number.md`. Ask what else could produce it, such as bots, one loud user, or the vendor's own staff.
 
 Stop when three more searches turn up no new person with the problem, or when the disproof search and the need search have each covered every place in the list above.
 

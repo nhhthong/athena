@@ -16,9 +16,7 @@ Answer each one with sources.
 
 Stop when each question has a sourced answer or a plain "the record does not say".
 
-## Proof
-
-Open every link and give it a date. Quote the paying party when it states its own reason. Most motives are inferred, so say for each one whether a source states it or you inferred it. Leave out what you cannot confirm, and say what the record does not answer.
+Quote the paying party when it states its own reason. Most motives are inferred, so say for each one whether a source states it.
 
 ## Return
 
