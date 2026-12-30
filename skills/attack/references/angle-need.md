@@ -1,6 +1,6 @@
 # Need
 
-Find out whether real people have this problem today, how often, and what they do about it now. Base the answer on what users did and wrote themselves. A vendor's, sponsor's, or author's belief is not evidence.
+Find out whether real people have this problem today, how often, and what they do about it now. Base the answer on what users did and wrote themselves. A vendor's, sponsor's, or author's belief is not evidence. For an internal tool, a dated account from a named role in the team, a ticket, or a log is evidence.
 
 ## Set it up
 
@@ -21,9 +21,10 @@ For each piece, record the link, the date, the exact words, and any number the s
 
 ## Test it
 
+- **Place**: whether the people are in the country where the user will sell. Search in its language too. Evidence from elsewhere is a hint, and it leaves the premise untested for that country.
 - **How often and how much**: how often the problem happens and what each time costs in minutes, money, or risk. Build the number from your sources and show the arithmetic.
 - **Workaround**: what people do today and how much it hurts. A cheap workaround limits what a better tool is worth.
-- **Recency**: whether the evidence comes from the last 12 months. A need that peaked years ago may already be met.
+- **Recency**: whether the evidence comes from the last 24 months. Mark older evidence as old. A need that peaked years ago may already be met.
 - **Disproof**: search for the evidence you wrote in step 2 as hard as you searched for the need. Report what you found.
 
 Check every count per `principle-explain-the-number.md`. Ask what else could produce it, such as bots, one loud user, or the vendor's own staff.

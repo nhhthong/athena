@@ -21,6 +21,9 @@ Check each area that the product touches, and skip the rest with a reason.
 - **Licensed sectors**: health, finance and payments, education, insurance, transport, telecom, and anything else that needs a license or approval before launch.
 - **Content and AI**: rules on user-generated content, content takedown, recommendation systems, AI-generated content, and labeling.
 - **Consumer protection**: refunds, subscription cancellation, terms of service, and advertising claims.
+- **Children and age limits**: rules on users below a certain age, age ratings, and paid random items in games.
+- **Accessibility**: whether the product has to meet an accessibility law, such as the European Accessibility Act in the EU, and which businesses are exempt.
+- **Product security**: duties to report vulnerabilities and to supply updates, such as the EU Cyber Resilience Act.
 - **App store and platform rules**: the store's own policies for the category, which can be stricter than the law.
 - **Intellectual property**: licenses of the data, models, and code the product would use.
 

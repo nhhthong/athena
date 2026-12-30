@@ -9,7 +9,7 @@ Try to break the design two ways: by running it, and by building a better one.
 3. Run each check and keep its exact command and output, per `principle-prove-it-works.md`. Keep each check in its own scratch folder or branch, so that checks do not interfere with each other.
 4. Hold the design against the findings from the other angles: the environment's limits, the need sentence, and the rivals' gap. A design that ignores one of them has a finding.
 
-Report a problem only if you ran something that shows it. Leave out matters of taste, such as naming or layout, and risks that only appear after some later change.
+Report a problem only if you ran something that shows it, or if the design conflicts with a finding that another angle proved. Cite that finding. Leave out matters of taste, such as naming or layout, and risks that only appear after some later change.
 
 ## Beat it
 

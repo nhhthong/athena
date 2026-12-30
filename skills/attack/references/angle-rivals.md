@@ -6,7 +6,7 @@ Before you search, write the result that would end or change the idea. For examp
 
 ## Where to look
 
-Cover all five. Search with the field's own name for the problem as well as the artifact's name for it.
+Cover each one that applies. Past hackathon entries apply only to a hackathon. Search with the field's own name for the problem as well as the plain words the artifact uses for it. Leave out an unreleased product name, per `research-rules.md`.
 
 1. Products: vendor sites, pricing pages, changelogs, and marketplace listings such as the Atlassian Marketplace, the VS Code Marketplace, the Chrome Web Store, and app stores.
 2. Open source: GitHub and GitLab, searched by topic and by the error message or task that people type. Record stars, the last commit date, and the open issue count.
@@ -20,7 +20,7 @@ Stop searching a place when three more queries turn up nothing new. Say where yo
 
 Open each link and check that it supports what you cite it for. Give every source a date. Label each claim as a fact (a source states it), an inference (you worked it out), or unknown. Leave out what you cannot confirm.
 
-What a vendor says about its own product is a claim. When it is cheap, test the claim: install the product, run the demo, or open the docs page that would show the limit. Mark a rival you could not run as "untested".
+What a vendor says about its own product is a claim. When it is cheap, test the claim: install the product in a sandbox per `research-rules.md`, run the demo, or open the docs page that would show the limit. Mark a rival you could not run as "untested".
 
 ## Compare
 
