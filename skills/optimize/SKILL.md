@@ -24,7 +24,7 @@ Write these down, and ask one question for what is missing:
 
 ## 2. Measure the baseline
 
-Write one command that runs the workload, prints the objective, and checks every constraint. Run it at least five times, and record the median and the range. The range is the noise. If the result never varies, one run is enough. If the baseline is too slow at full size, measure it at three smaller sizes, extrapolate, and label the figure as an estimate. Compare the output at the largest size it can finish. For speed, memory, or throughput, follow `references/benchmark-checklist.md`.
+Write one command that runs the workload, prints the objective, and checks every constraint. Run it at least five times, and record the median and the range. The range is the noise. If all five results are identical, one run is enough for each later measurement. If the baseline is too slow at full size, measure it at three smaller sizes, extrapolate, and label the figure as an estimate. Compare the output at the largest size it can finish. For speed, memory, or throughput, follow `references/benchmark-checklist.md`.
 
 For a problem of choice, such as a schedule, a route, a packing, or an allocation, also score the current way and a simple greedy answer.
 

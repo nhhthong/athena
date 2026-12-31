@@ -20,7 +20,7 @@ List what was tried and exactly where each try broke. If there is no failing cas
 
 ## 3. Build the checker and the small cases
 
-1. Write a checker that accepts a right answer and rejects a wrong one. Show it doing both. When the answer is a proof, the checker is a reader who tests each step.
+1. Write a checker that accepts a right answer and rejects a wrong one. Show it doing both. It shares no code with the solution, so that one mistake cannot hide in both. When the answer is a proof, the checker is a reader who tests each step.
 2. Solve the smallest cases by brute force or by hand. Grow them until a pattern shows or the method breaks.
 3. Keep these answers. Every later idea has to match them.
 
@@ -47,7 +47,7 @@ When every route dies at the same place, go back to step 2 with that fact.
 
 ## 6. Attack the answer
 
-- Run it against brute force on many random small inputs.
+- Run it against brute force on every input up to the largest size where that is practical, and then on many random inputs of the largest sizes that brute force can still solve.
 - Try the edges: empty, one, largest, equal, negative, and repeated.
 - Search for one counterexample as if you were paid for it.
 - Run it at the real size, and measure time and memory.
@@ -59,7 +59,8 @@ Fix what breaks, and run all of it again.
 
 Start with one of these results, and never claim more than was checked.
 
-- **Solved**: the solution, why it works in a few sentences, and the checks it passed.
+- **Solved, proved**: the solution, and a proof that covers every valid input. A problem with a single input also counts when the checker confirms everything that was asked.
+- **Solved, tested**: the solution, why it should work in a few sentences, the checks it passed, and the input sizes they covered. Say that no proof exists and that an untested input may still break it. Passing tests never make it **proved**.
 - **Solved in part**: what holds, and under which extra conditions.
 - **Not possible**: the proof, or the source of the known result, and the closest thing that is possible.
 - **Open**: the smallest case that still fails, what was ruled out, and the most promising next step.

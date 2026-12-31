@@ -28,11 +28,13 @@ Start Market and Pain at once, each in its own subagent. When both finish, start
 | Pain | `references/scan-pain.md` |
 | Law | `references/scan-law.md`. For a hackathon entry that will not be sold, only its short check. |
 
-Each brief holds the frame, the constraints or the hackathon checklist, the access result, the scan's share of the searches, the full paths of its guide and of `../attack/references/evidence-rules.md`, and this text:
+Each brief holds the frame, the constraints or the hackathon checklist, the access result, the scan's share of the searches, the full paths of its guide and of `../attack/references/evidence-rules.md`, the full path of its result file, and this text:
 
-> Follow the guide and the evidence rules, and read no other file of this skill unless they name it. Keep the exact words and numbers. Stop when three more searches add nothing or when your searches are used up, and say where you stopped.
+> Follow the guide and the evidence rules, and read no other file of this skill unless they name it. Keep the exact words and numbers. Stop when three more searches add nothing or when your searches are used up, and say where you stopped. Write the full result to the result file. Return the path, the main results with their links, and the blocked sources.
 
-Without subagents, run Market, Pain, and Law in that order yourself. Write each result to `think-<topic>.<scan>.md`, and keep three lines of it in mind.
+The result file is `think-<topic>.<scan>.md`. If a subagent cannot write files, save what it returns there yourself.
+
+Without subagents, run Market, Pain, and Law in that order yourself. Write each result to its result file, and keep three lines of it in mind.
 
 ## 3. Turn evidence into ideas
 
@@ -42,14 +44,24 @@ Without subagents, run Market, Pain, and Law in that order yourself. Write each 
 
 ## 4. Rank
 
-Score each line from 1 to 5, with the reason and the source. A 1 means the evidence points against the idea, a 2 means you searched and found nothing, a 3 means it is mixed or thin, and a 5 means several independent sources support it.
+Score each line from 1 to 5, with the reason and the source. Higher is always better for the idea. Pain, Payment, and Gap use this scale:
+
+| Score | Evidence |
+| --- | --- |
+| 1 | It points against the idea. |
+| 2 | You searched and found nothing. |
+| 3 | Only one source supports the idea, or good sources disagree. |
+| 4 | Two independent sources support it. |
+| 5 | Three or more independent sources support it. |
+
+The two fit lines use 5 for a full match, 3 for a match after a cut, and 1 for a poor match. Use 2 and 4 for cases in between.
 
 - **Pain**: how many people, how often, and at what cost.
 - **Payment**: proof that people pay for this or something near it. For a free product, proof that they adopt it.
 - **Gap**: how badly existing products cover it, from their reviews.
 - **Fit to limits**: how well it matches the time, team, budget, and stack.
 - **Fit to judging**: for a hackathon only, how well it scores on each criterion.
-- **Legal risk**: 5 means no rule applies, 3 means the rules need real work, and 2 means a license the team can get in time. This line uses its own scale.
+- **Legal risk**: 5 means no rule applies, 4 means the rules need little work, 3 means they need real work, 2 means the product needs a license that the team can get in time, and 1 means it needs a license that may not come in time.
 
 When a source was blocked or a limit is unknown, write "unknown". Count it as 1 at the low end and 5 at the high end, show the total as a range, and sort by the low end. The mode file says which lines count. For an internal tool, count Pain, Gap, and Fit to limits.
 

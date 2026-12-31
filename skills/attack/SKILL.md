@@ -48,13 +48,15 @@ Leaving one out needs a reason in the report.
 
 ## 5. Fan out
 
-Do the access check in `references/access.md`. Then start one subagent per angle, all at once. Run Design last, and give it the other findings.
+Do the access check in `references/access.md`. Then start one subagent for each angle except Design, all at once. When all of them have finished, start Design with the paths of their result files.
 
-Each brief holds the frame, the paths of the artifact and of the user's brief, the premises assigned to the angle, the access result, the angle's share of the searches, the full paths of its guide and of `references/evidence-rules.md`, any evidence from the `think` file, and this text:
+Each brief holds the frame, the paths of the artifact and of the user's brief, the premises assigned to the angle, the access result, the angle's share of the searches, the full paths of its guide and of `references/evidence-rules.md`, the full path of its result file, any evidence from the `think` file, and this text:
 
-> Show that the artifact is wrong from this angle. Follow the guide and the evidence rules, and read no other file of this skill unless they name it. For each finding, give the premise or requirement it breaks, the artifact's own words, and the proof. Mark each premise as held, broke, or untested. Finding nothing is acceptable, but it does not mean that a premise held. Stop when your premises are settled, when three more searches add nothing, or when your searches are used up.
+> Show that the artifact is wrong from this angle. Follow the guide and the evidence rules, and read no other file of this skill unless they name it. For each finding, give the premise or requirement it breaks, the artifact's own words, and the proof. Mark each premise as held, broke, or untested. Finding nothing is acceptable, but it does not mean that a premise held. Stop when your premises are settled, when three more searches add nothing, or when your searches are used up. Write the full result to the result file, with the quote and link, or the command and output, behind each mark. Return the path, the findings, the marks, and the blocked sources.
 
-Without subagents, run the angles yourself in the order of the table. Write each result to `attack-<name>.<angle>.md`, and keep three lines of it in mind.
+The result file is `attack-<name>.<angle>.md`, next to the artifact. If a subagent cannot write files, save what it returns there yourself.
+
+Without subagents, run the angles yourself in the order of the table. Write each result to its result file, and keep three lines of it in mind.
 
 ## 6. Check every finding
 
@@ -64,7 +66,7 @@ Without subagents, run the angles yourself in the order of the table. Write each
    - **Note**: true, but it changes no decision.
 
    Within scope means that the user, the problem, the brief, and the time left stay the same.
-2. For each kill and fix finding, open the source or run the command once more yourself. Drop what does not repeat or fails the evidence rules.
+2. For each kill and fix finding, and for each top premise marked **held**, open the source or run the command once more yourself. Drop a finding that does not repeat or fails the evidence rules. Mark a top premise **untested** if its proof does not repeat, fails the evidence rules, or does not show what the premise says. If the proof shows the opposite, that is a finding.
 3. Argue against each kill and fix finding once, from the artifact's side, with proof. Drop the ones that lose.
 4. Mark the premises again. One whose finding was dropped is **held** if the counterargument proved it, and **untested** if not.
 
@@ -75,7 +77,7 @@ Take the first that applies.
 1. **Kill**: a kill finding stands.
 2. **Unproven**: a top premise is untested, or a rule that could block the artifact is unknown.
 3. **Fix**: a fix finding stands.
-4. **Ship**: every top premise held on evidence.
+4. **Ship**: every top premise held on evidence that passed step 6.
 
 ## Report
 
@@ -83,7 +85,7 @@ Save it as `attack-<name>.md` next to the artifact. Write it per `../defense/ref
 
 - **Verdict**, the findings or open premises behind it, and the depth.
 - **Artifact**: its path, one paragraph on what it is, and the paths of its brief and `think` file. Then the frame.
-- **Premises**: each with its test, its angle, its mark, and the evidence.
+- **Premises**: each with its test, its angle, its mark, the evidence, and the path of the result file.
 - **Rules**: the table from that angle.
 - **Findings**: kill, fix, then note. Each has an id (`A1`), its proof, and how the counterargument went.
 - **Dropped** findings and **skipped** angles, with reasons.
